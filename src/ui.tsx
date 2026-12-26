@@ -66,7 +66,10 @@ const icons = {
   play: "M8 5l11 7-11 7z",
   mail: "M4 6h16v12H4zM4 7l8 6 8-6",
   pin: "M12 21s7-6 7-11.5A7 7 0 0 0 5 9.5C5 15 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z",
-  building: "M5 21V4h10v17M15 9h4v12M3 21h18M8 8h4M8 12h4M8 16h4"
+  building: "M5 21V4h10v17M15 9h4v12M3 21h18M8 8h4M8 12h4M8 16h4",
+  home: "M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6",
+  shop: "M4 10v10h16V10M3 10l2-6h14l2 6zM9 20v-6h6v6",
+  compass: "M12 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM11 6.700L6 21M13 6.700L18 21M8.500 14q3.500 2.500 7 0"
 };
 
 export type IconName = keyof typeof icons;

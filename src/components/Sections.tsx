@@ -90,7 +90,7 @@ export function Why() {
 
 export function Spaces({ onOpen }: { onOpen: (category: Category) => void }) {
   return (
-    <section className="section tinted">
+    <section className="section tinted blueprint">
       <div className="wrap">
         <Head eyebrow="Where it fits" title="Solutions for" accent="every kind of space." text="Start with the kind of space you are planning, then open the systems that suit it." />
         <div className="spaces">
@@ -104,11 +104,12 @@ export function Spaces({ onOpen }: { onOpen: (category: Category) => void }) {
                 </div>
               </div>
               <div className="space-body">
+                <span className="space-icon"><Icon name={s.icon} size={26} /></span>
                 <p>{s.text}</p>
                 <ul>
                   {s.links.map(id => {
                     const category = categories.find(c => c.id === id)!;
-                    return <li key={id}><button type="button" onClick={() => onOpen(category)}>{category.title} <Icon name="arrow" size={16} /></button></li>;
+                    return <li key={id}><button type="button" onClick={() => onOpen(category)}>{category.title} <span><Icon name="arrow" size={16} /></span></button></li>;
                   })}
                 </ul>
               </div>

@@ -1,4 +1,5 @@
 import { categories } from "./data";
+import type { IconName } from "./ui";
 
 // Section content for the home page. Product families and FAQs live in data.ts.
 // Image values are file names in public/images (see IMAGE-SOURCES.md).
@@ -97,11 +98,11 @@ export const finishes = [
   { name: "Wood effect", swatch: "repeating-linear-gradient(94deg,#b98a5a 0 9px,#a27246 9px 13px,#c29666 13px 20px)" }
 ];
 
-export const spaces = [
-  { title: "Homes & apartments", text: "Windows, balcony systems, kitchens and wardrobes.", image: "open-plan", links: ["windows", "kitchens", "furniture"] },
-  { title: "Offices & workplaces", text: "Cabins, meeting rooms, partitions and storage.", image: "studio", links: ["office", "partitions", "doors"] },
-  { title: "Retail & hospitality", text: "Shopfronts, entrances, railings and feature glass.", image: "restaurant", links: ["facades", "balconies", "special-glass"] },
-  { title: "Architects & builders", text: "Coordinated openings and interiors from drawings.", image: "drawings", links: ["windows", "facades", "interior-doors"] }
+export const spaces: { title: string; text: string; image: string; icon: IconName; links: string[] }[] = [
+  { title: "Homes & apartments", text: "Windows, balcony systems, kitchens and wardrobes.", image: "open-plan", icon: "home", links: ["windows", "kitchens", "furniture"] },
+  { title: "Offices & workplaces", text: "Cabins, meeting rooms, partitions and storage.", image: "studio", icon: "building", links: ["office", "partitions", "doors"] },
+  { title: "Retail & hospitality", text: "Shopfronts, entrances, railings and feature glass.", image: "restaurant", icon: "shop", links: ["facades", "balconies", "special-glass"] },
+  { title: "Architects & builders", text: "Coordinated openings and interiors from drawings.", image: "drawings", icon: "compass", links: ["windows", "facades", "interior-doors"] }
 ];
 
 export const gallery = [
