@@ -92,19 +92,26 @@ export function Spaces({ onOpen }: { onOpen: (category: Category) => void }) {
   return (
     <section className="section tinted">
       <div className="wrap">
-        <Head eyebrow="Where it fits" title="Solutions for" accent="every kind of space." />
+        <Head eyebrow="Where it fits" title="Solutions for" accent="every kind of space." text="Start with the kind of space you are planning, then open the systems that suit it." />
         <div className="spaces">
-          {spaces.map(s => (
+          {spaces.map((s, i) => (
             <article key={s.title} className="reveal">
-              <Photo name={s.image} alt="" sizes="(max-width: 560px) 100vw, (max-width: 1100px) 50vw, 320px" />
-              <h3>{s.title}</h3>
-              <p>{s.text}</p>
-              <ul>
-                {s.links.map(id => {
-                  const category = categories.find(c => c.id === id)!;
-                  return <li key={id}><button type="button" onClick={() => onOpen(category)}>{category.title} <Icon name="arrow" size={14} /></button></li>;
-                })}
-              </ul>
+              <div className="space-media">
+                <Photo name={s.image} alt="" sizes="(max-width: 700px) 100vw, (max-width: 1464px) 50vw, 644px" />
+                <div className="space-title">
+                  <span>0{i + 1}</span>
+                  <h3>{s.title}</h3>
+                </div>
+              </div>
+              <div className="space-body">
+                <p>{s.text}</p>
+                <ul>
+                  {s.links.map(id => {
+                    const category = categories.find(c => c.id === id)!;
+                    return <li key={id}><button type="button" onClick={() => onOpen(category)}>{category.title} <Icon name="arrow" size={16} /></button></li>;
+                  })}
+                </ul>
+              </div>
             </article>
           ))}
         </div>
