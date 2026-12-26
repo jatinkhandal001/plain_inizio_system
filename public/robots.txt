@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inizio-alluminium-system.netlify.app/sitemap.xml
